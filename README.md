@@ -13,7 +13,7 @@ It may be useful as an example of enemy behavior built from state machines.
 | `Source/` | Game code |
 | `Source/SM*.cpp` | State machines for the player, enemies and projectiles |
 | `Source/statemch.*`, `msg*` | State machine and messaging framework by Steve Rabin; see [StateMachineReadme.txt](StateMachineReadme.txt) |
-| `Source/unittest*.cpp` | State machines that exercise that framework inside the running game |
+| `Source/unittest*.cpp` | State machines that exercise that framework. They are compiled in, but nothing starts them |
 | `Source/DXUT/` | Microsoft's DirectX utility library |
 | `Media/` | Models, textures, sounds and the level file |
 | `Release/UWGame.exe` | Windows build from the time |
@@ -51,4 +51,4 @@ Requires Windows, Visual Studio 2008 and the legacy Direct3D SDK. Open `UWGame_2
 
 ## License and credits
 
-There is no license, because the repository includes other people's work. It uses example code, models and textures from the Direct3D SDK, and Steve Rabin's state machine code. Some textures came from cgtextures.com and cannot be sold.
+There is no license, because the repository includes other people's work. It uses example code, models and textures from the Direct3D SDK, Steve Rabin's state machine code, and Dan Chang's collision code in `Source/Collision.*`. Keep the copyright notices in those files. Some textures came from cgtextures.com and cannot be sold.

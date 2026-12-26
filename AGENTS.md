@@ -18,6 +18,6 @@ A Direct3D 9 game in C++ from a 2009 certificate course, kept for reference. Don
 
 ## Building
 
-Needs Windows, Visual Studio 2008 and the legacy Direct3D SDK. There is no CI, so changes can't be verified here. Say so when proposing one. The `unittest*.cpp` files are state machines that run inside the game, not a test suite that can be run separately.
+Needs Windows, Visual Studio 2008 and the legacy Direct3D SDK. There is no CI, so changes can't be verified here. Say so when proposing one. The `unittest*.cpp` files are not a test suite. They are state machines that nothing starts; to run one, push it onto a game object in `Game.cpp` and watch the debug output.
 
 Changes to `master` go through a pull request.
